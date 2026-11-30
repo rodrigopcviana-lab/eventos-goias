@@ -1,13 +1,13 @@
 {
- "inicio": "2026-11-29T15:50:57.646285-03:00",
+ "inicio": "2026-11-30T00:40:19.680249-03:00",
  "fontes": {
   "Sympla": {
-   "eventos": 280,
-   "segundos": 230
+   "eventos": 272,
+   "segundos": 188
   },
   "Bilheteria Digital": {
    "eventos": 4,
-   "segundos": 9
+   "segundos": 10
   },
   "Outgo": {
    "eventos": 2,
@@ -18,18 +18,18 @@
    "segundos": 1
   },
   "OTicket": {
-   "eventos": 10,
-   "segundos": 18
+   "eventos": 9,
+   "segundos": 17
   },
   "Virtual Ticket": {
    "eventos": 0,
-   "segundos": 0
+   "segundos": 1
   }
  },
- "fim": "2026-11-29T15:55:16.764690-03:00",
- "pedidos": 153,
+ "fim": "2026-11-30T00:43:58.463618-03:00",
+ "pedidos": 122,
  "planilha": "/home/runner/work/eventos-goias/eventos-goias/saida/eventos_goias.xlsx",
- "eventos_futuros": 312,
- "novos_hoje": 2,
+ "eventos_futuros": 290,
+ "novos_hoje": 0,
  "ok": true
 }
