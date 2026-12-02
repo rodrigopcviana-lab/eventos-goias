@@ -1,13 +1,13 @@
 {
- "inicio": "2026-11-30T20:38:18.068696-03:00",
+ "inicio": "2026-12-02T05:13:05.583445-03:00",
  "fontes": {
   "Sympla": {
-   "eventos": 294,
-   "segundos": 170
+   "eventos": 0,
+   "erro": "falha de rede em https://www.sympla.com.br/eventos/goiania-go?page=5: The read operation timed out"
   },
   "Bilheteria Digital": {
    "eventos": 4,
-   "segundos": 9
+   "segundos": 10
   },
   "Outgo": {
    "eventos": 2,
@@ -15,21 +15,21 @@
   },
   "Blacktag": {
    "eventos": 0,
-   "segundos": 1
+   "segundos": 0
   },
   "OTicket": {
-   "eventos": 10,
-   "segundos": 42
+   "eventos": 8,
+   "segundos": 18
   },
   "Virtual Ticket": {
    "eventos": 0,
-   "segundos": 0
+   "segundos": 1
   }
  },
- "fim": "2026-11-30T20:42:01.599822-03:00",
- "pedidos": 140,
+ "fim": "2026-12-02T05:15:32.811100-03:00",
+ "pedidos": 26,
  "planilha": "/home/runner/work/eventos-goias/eventos-goias/saida/eventos_goias.xlsx",
- "eventos_futuros": 320,
- "novos_hoje": 30,
+ "eventos_futuros": 303,
+ "novos_hoje": 0,
  "ok": true
 }
