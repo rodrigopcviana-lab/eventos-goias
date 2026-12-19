@@ -1,13 +1,13 @@
 {
- "inicio": "2026-12-18T22:36:48.926504-03:00",
+ "inicio": "2026-12-19T12:34:47.797440-03:00",
  "fontes": {
   "Sympla": {
    "eventos": 0,
-   "segundos": 18
+   "segundos": 17
   },
   "Bilheteria Digital": {
    "eventos": 4,
-   "segundos": 9
+   "segundos": 8
   },
   "Outgo": {
    "eventos": 0,
@@ -15,7 +15,7 @@
   },
   "Blacktag": {
    "eventos": 0,
-   "segundos": 1
+   "erro": "HTTP 403 em https://blacktag.com.br/eventos"
   },
   "OTicket": {
    "eventos": 9,
@@ -26,10 +26,10 @@
    "segundos": 0
   }
  },
- "fim": "2026-12-18T22:37:32.849943-03:00",
- "pedidos": 29,
+ "fim": "2026-12-19T12:35:29.215039-03:00",
+ "pedidos": 28,
  "planilha": "/home/runner/work/eventos-goias/eventos-goias/saida/eventos_goias.xlsx",
- "eventos_futuros": 199,
+ "eventos_futuros": 188,
  "novos_hoje": 0,
  "ok": true
 }
