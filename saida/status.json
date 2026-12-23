@@ -1,5 +1,5 @@
 {
- "inicio": "2026-12-22T14:39:15.968429-03:00",
+ "inicio": "2026-12-22T23:51:06.894701-03:00",
  "fontes": {
   "Sympla": {
    "eventos": 0,
@@ -19,15 +19,15 @@
   },
   "OTicket": {
    "eventos": 6,
-   "segundos": 12
+   "segundos": 10
   },
   "Virtual Ticket": {
    "eventos": 0,
    "segundos": 0
   }
  },
- "fim": "2026-12-22T14:39:57.555608-03:00",
- "pedidos": 27,
+ "fim": "2026-12-22T23:51:46.425354-03:00",
+ "pedidos": 26,
  "planilha": "/home/runner/work/eventos-goias/eventos-goias/saida/eventos_goias.xlsx",
  "eventos_futuros": 142,
  "novos_hoje": 0,
