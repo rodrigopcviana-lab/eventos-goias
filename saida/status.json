@@ -1,5 +1,5 @@
 {
- "inicio": "2026-12-22T23:51:06.894701-03:00",
+ "inicio": "2026-12-23T14:31:15.177425-03:00",
  "fontes": {
   "Sympla": {
    "eventos": 0,
@@ -11,7 +11,7 @@
   },
   "Outgo": {
    "eventos": 0,
-   "segundos": 1
+   "segundos": 2
   },
   "Blacktag": {
    "eventos": 0,
@@ -19,17 +19,17 @@
   },
   "OTicket": {
    "eventos": 6,
-   "segundos": 10
+   "segundos": 13
   },
   "Virtual Ticket": {
    "eventos": 0,
    "segundos": 0
   }
  },
- "fim": "2026-12-22T23:51:46.425354-03:00",
+ "fim": "2026-12-23T14:31:58.573464-03:00",
  "pedidos": 26,
  "planilha": "/home/runner/work/eventos-goias/eventos-goias/saida/eventos_goias.xlsx",
- "eventos_futuros": 142,
+ "eventos_futuros": 139,
  "novos_hoje": 0,
  "ok": true
 }
