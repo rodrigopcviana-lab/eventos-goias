@@ -1,5 +1,5 @@
 {
- "inicio": "2026-12-24T14:26:02.930334-03:00",
+ "inicio": "2026-12-24T23:44:14.393936-03:00",
  "fontes": {
   "Sympla": {
    "eventos": 0,
@@ -7,7 +7,7 @@
   },
   "Bilheteria Digital": {
    "eventos": 4,
-   "segundos": 8
+   "segundos": 9
   },
   "Outgo": {
    "eventos": 0,
@@ -19,15 +19,15 @@
   },
   "OTicket": {
    "eventos": 7,
-   "segundos": 32
+   "segundos": 14
   },
   "Virtual Ticket": {
    "eventos": 0,
    "segundos": 0
   }
  },
- "fim": "2026-12-24T14:27:02.570753-03:00",
- "pedidos": 39,
+ "fim": "2026-12-24T23:44:57.378328-03:00",
+ "pedidos": 28,
  "planilha": "/home/runner/work/eventos-goias/eventos-goias/saida/eventos_goias.xlsx",
  "eventos_futuros": 137,
  "novos_hoje": 1,
