@@ -1,33 +1,33 @@
 {
- "inicio": "2027-01-01T00:08:45.677540-03:00",
+ "inicio": "2027-01-01T15:27:55.749140-03:00",
  "fontes": {
   "Sympla": {
    "eventos": 0,
-   "segundos": 19
+   "segundos": 17
   },
   "Bilheteria Digital": {
-   "eventos": 5,
-   "segundos": 10
+   "eventos": 0,
+   "erro": "HTTP 403 em https://www.bilheteriadigital.com/GO/as/1"
   },
   "Outgo": {
    "eventos": 0,
-   "segundos": 3
+   "segundos": 1
   },
   "Blacktag": {
    "eventos": 0,
-   "segundos": 0
+   "segundos": 1
   },
   "OTicket": {
    "eventos": 7,
-   "segundos": 13
+   "segundos": 12
   },
   "Virtual Ticket": {
    "eventos": 0,
-   "segundos": 1
+   "segundos": 0
   }
  },
- "fim": "2027-01-01T00:09:30.612414-03:00",
- "pedidos": 28,
+ "fim": "2027-01-01T15:28:27.028013-03:00",
+ "pedidos": 22,
  "planilha": "/home/runner/work/eventos-goias/eventos-goias/saida/eventos_goias.xlsx",
  "eventos_futuros": 117,
  "novos_hoje": 0,
