@@ -1,5 +1,5 @@
 {
- "inicio": "2027-01-01T15:27:55.749140-03:00",
+ "inicio": "2027-01-01T23:52:52.256309-03:00",
  "fontes": {
   "Sympla": {
    "eventos": 0,
@@ -26,7 +26,7 @@
    "segundos": 0
   }
  },
- "fim": "2027-01-01T15:28:27.028013-03:00",
+ "fim": "2027-01-01T23:53:23.595863-03:00",
  "pedidos": 22,
  "planilha": "/home/runner/work/eventos-goias/eventos-goias/saida/eventos_goias.xlsx",
  "eventos_futuros": 117,
