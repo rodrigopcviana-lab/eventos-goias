@@ -1,9 +1,9 @@
 {
- "inicio": "2027-01-01T23:52:52.256309-03:00",
+ "inicio": "2027-01-02T14:01:50.112387-03:00",
  "fontes": {
   "Sympla": {
    "eventos": 0,
-   "segundos": 17
+   "segundos": 19
   },
   "Bilheteria Digital": {
    "eventos": 0,
@@ -18,18 +18,18 @@
    "segundos": 1
   },
   "OTicket": {
-   "eventos": 7,
-   "segundos": 12
+   "eventos": 3,
+   "segundos": 13
   },
   "Virtual Ticket": {
    "eventos": 0,
    "segundos": 0
   }
  },
- "fim": "2027-01-01T23:53:23.595863-03:00",
+ "fim": "2027-01-02T14:02:24.323399-03:00",
  "pedidos": 22,
  "planilha": "/home/runner/work/eventos-goias/eventos-goias/saida/eventos_goias.xlsx",
- "eventos_futuros": 117,
+ "eventos_futuros": 105,
  "novos_hoje": 0,
  "ok": true
 }
